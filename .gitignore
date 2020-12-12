@@ -31,7 +31,6 @@ local.properties
 
 # Visual Studio Code
 #
-.vscode/
 
 # node.js
 #
@@ -61,3 +60,4 @@ buck-out/
 
 # CocoaPods
 /ios/Pods/
+config.bat
